@@ -1,0 +1,363 @@
+{
+  "knowledge_version": "1.1.0",
+  "last_updated": "2026-08-31",
+  "property": {
+    "name": "Eastern Sands Motel",
+    "address": {
+      "street": "1 Bellerine Street",
+      "city": "Geelong",
+      "state": "Victoria",
+      "postcode": "3220",
+      "country": "Australia"
+    },
+    "phone": "03 5221 5577",
+    "email": "info@easternsandsmotel.com.au",
+    "additional_contact_emails": [
+      "easternsands1@gmail.com"
+    ],
+    "website": "https://easternsandsmotel.com.au/",
+    "booking_url": "https://easternsandsmotel.bookus.direct/",
+    "description": "Eastern Sands Motel is located in central Geelong, approximately 100 metres from shopping centres, 100 metres from the Geelong waterfront and 200 metres from Geelong hospitals.",
+    "room_count": 25,
+    "general_room_categories": [
+      "Standard",
+      "Deluxe"
+    ],
+    "verified_room_facilities": [
+      "Air conditioning",
+      "Wireless internet",
+      "Cable or satellite TV",
+      "DVD player",
+      "Tea and coffee making facilities",
+      "Microwave",
+      "Hair dryer",
+      "Computer hookup",
+      "Private bathroom",
+      "Iron and ironing board",
+      "Toaster"
+    ],
+    "room_options": [
+      "Non-smoking rooms are available",
+      "Deluxe rooms with bay views are available"
+    ]
+  },
+  "stay_information": {
+    "check_in_from": "14:00",
+    "check_out_before": "10:00",
+    "reception_hours": [
+      {
+        "period": "morning",
+        "opens": "10:00",
+        "closes": "11:30"
+      },
+      {
+        "period": "afternoon",
+        "opens": "14:00",
+        "closes": "20:30"
+      }
+    ],
+    "guest_address_required_for_booking": false,
+    "guest_phone_required_for_booking": true,
+    "minimum_age_limit": null,
+    "children_policy": "Children of all ages are allowed.",
+    "children_rates": "Children aged 2 years and under can stay for free.",
+    "pet_policy": "No pets allowed.",
+    "official_website_opening_hours": "10:00 to 21:00",
+    "hours_conflict_note": "The official contact page states opening time from 10:00 to 21:00, while the direct-booking page lists reception from 10:00 to 11:30 and 14:00 to 20:30. Guests should call the motel to confirm reception availability."
+  },
+  "property_amenities_and_services": {
+    "confirmed_from_official_website": [
+      "Restaurant",
+      "Computer hookups in rooms",
+      "Fax services for guests"
+    ],
+    "listed_but_confirmation_recommended": [
+      "Babysitting service",
+      "Room service",
+      "Video cassette player availability",
+      "Video tape rental",
+      "Long-distance telephone service"
+    ],
+    "restaurant": {
+      "name": "Malt Shovel Taphouse Geelong",
+      "website_description_summary": "The accommodation page states that the on-site venue serves dinner, including rotisserie meats, other mains and desserts, and offers craft beer experiences.",
+      "current_operation_requires_confirmation": true
+    }
+  },
+  "location_and_nearby": {
+    "location_summary": "The property is in central Geelong and the official website describes it as within walking distance of the waterfront.",
+    "website_distance_claims": [
+      {
+        "place": "Shopping centres",
+        "approximate_distance_metres": 100
+      },
+      {
+        "place": "Geelong waterfront",
+        "approximate_distance_metres": 100
+      },
+      {
+        "place": "Geelong hospitals",
+        "approximate_distance_metres": 200
+      }
+    ],
+    "nearby_attractions": [
+      "Eastern Beach Reserve",
+      "National Wool Museum",
+      "Geelong Wine Region",
+      "Point Lonsdale",
+      "Geelong Vintage Market",
+      "Geelong Carousel",
+      "Geelong Botanic Gardens",
+      "Eastern Beach promenade",
+      "Geelong Gallery",
+      "Geelong Performing Arts Centre",
+      "Kardinia Park stadium",
+      "Great Ocean Road",
+      "Bells Beach"
+    ],
+    "nearby_activities": [
+      "Fishing",
+      "Water skiing",
+      "Snorkelling",
+      "Boating",
+      "Cycling",
+      "Golf",
+      "Wine tours"
+    ],
+    "transport_information": [
+      "Local bus routes serve central Geelong and surrounding suburbs",
+      "Taxi and car services are available in Geelong"
+    ]
+  },
+  "rooms": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "maximum_guests": 3,
+      "beds": [
+        {
+          "type": "single",
+          "quantity": 1
+        },
+        {
+          "type": "queen",
+          "quantity": 1
+        }
+      ],
+      "verified_features": [
+        "Cable TV"
+      ],
+      "pricing": {
+        "dynamic": true,
+        "currency": "AUD",
+        "observed_from_per_night": 145.0,
+        "observed_for": {
+          "check_in": "2026-08-31",
+          "check_out": "2026-09-01",
+          "rooms": 1,
+          "adults": 1,
+          "children": 0
+        }
+      }
+    },
+    {
+      "id": "deluxe-queen-balcony",
+      "name": "Deluxe Queen Balcony",
+      "maximum_guests": 2,
+      "beds": [
+        {
+          "type": "queen",
+          "quantity": 1
+        }
+      ],
+      "verified_features": [
+        "Balcony",
+        "Cable TV"
+      ],
+      "pricing": {
+        "dynamic": true,
+        "currency": "AUD",
+        "observed_from_per_night": 150.0,
+        "observed_for": {
+          "check_in": "2026-08-31",
+          "check_out": "2026-09-01",
+          "rooms": 1,
+          "adults": 1,
+          "children": 0
+        }
+      }
+    },
+    {
+      "id": "deluxe-bay-view",
+      "name": "Deluxe Bay View",
+      "maximum_guests": 3,
+      "beds": [
+        {
+          "type": "single",
+          "quantity": 1
+        },
+        {
+          "type": "queen",
+          "quantity": 1
+        }
+      ],
+      "verified_features": [
+        "Bay view",
+        "Cable TV"
+      ],
+      "pricing": {
+        "dynamic": true,
+        "currency": "AUD",
+        "observed_from_per_night": 155.0,
+        "observed_for": {
+          "check_in": "2026-08-31",
+          "check_out": "2026-09-01",
+          "rooms": 1,
+          "adults": 1,
+          "children": 0
+        }
+      }
+    },
+    {
+      "id": "standard-family-room-queen",
+      "name": "Standard Family Room Queen",
+      "maximum_guests": 4,
+      "beds": [],
+      "bed_configuration_note": "The booking page did not display a bed configuration when this information was collected.",
+      "verified_features": [
+        "Cable TV"
+      ],
+      "pricing": {
+        "dynamic": true,
+        "currency": "AUD",
+        "observed_from_per_night": 170.0,
+        "observed_for": {
+          "check_in": "2026-08-31",
+          "check_out": "2026-09-01",
+          "rooms": 1,
+          "adults": 1,
+          "children": 0
+        }
+      }
+    },
+    {
+      "id": "family-bay-view",
+      "name": "Family Bay View",
+      "maximum_guests": 5,
+      "beds": [
+        {
+          "type": "single",
+          "quantity": 3
+        },
+        {
+          "type": "queen",
+          "quantity": 1
+        }
+      ],
+      "verified_features": [
+        "Bay view",
+        "Cable TV"
+      ],
+      "pricing": {
+        "dynamic": true,
+        "currency": "AUD",
+        "observed_from_per_night": 259.0,
+        "observed_for": {
+          "check_in": "2026-08-31",
+          "check_out": "2026-09-01",
+          "rooms": 1,
+          "adults": 1,
+          "children": 0
+        }
+      }
+    }
+  ],
+  "rate_information": {
+    "prices_are_dynamic": true,
+    "availability_is_dynamic": true,
+    "currency": "AUD",
+    "booking_instruction": "Direct guests to the official booking URL for current prices and availability.",
+    "observed_cancellation_summary": "The displayed standard rates stated free cancellation up to 1 day before arrival.",
+    "cancellation_warning": "Cancellation conditions can vary by rate and booking date. Guests must confirm the conditions shown during booking."
+  },
+  "unconfirmed_information": [
+    "Parking arrangements and charges",
+    "Accessible rooms and accessibility features",
+    "Extra-bed and cot availability",
+    "Security deposit or pre-authorisation requirements",
+    "Accepted payment methods",
+    "Smoking areas outside guest rooms",
+    "Early check-in and late check-out availability",
+    "Restaurant opening days and hours"
+  ],
+  "chatbot_rules": {
+    "do_not_guarantee_availability": true,
+    "do_not_guarantee_observed_prices": true,
+    "do_not_complete_bookings": true,
+    "current_booking_information_url": "https://easternsandsmotel.bookus.direct/",
+    "unknown_information_response": "This information has not been confirmed. Please contact Eastern Sands Motel directly on 03 5221 5577.",
+    "conflicting_information_response": "The motel's official website and booking page show different information for this item. Please call 03 5221 5577 to confirm the current details."
+  },
+  "source_metadata": {
+    "primary_source": "https://easternsandsmotel.bookus.direct/",
+    "retrieved_on": "2026-08-31",
+    "source_type": "public direct-booking page and official property website",
+    "sources": [
+      {
+        "url": "https://easternsandsmotel.bookus.direct/",
+        "used_for": [
+          "Room names",
+          "Guest capacity",
+          "Displayed bed configurations",
+          "Observed example prices",
+          "Booking policies",
+          "Check-in and check-out times",
+          "Booking-page reception hours"
+        ]
+      },
+      {
+        "url": "https://easternsandsmotel.com.au/",
+        "used_for": [
+          "Property overview",
+          "Location claims"
+        ]
+      },
+      {
+        "url": "https://easternsandsmotel.com.au/accommodation/",
+        "used_for": [
+          "Room count",
+          "General room amenities",
+          "Business facilities",
+          "Restaurant information",
+          "Nearby activities and transport"
+        ]
+      },
+      {
+        "url": "https://easternsandsmotel.com.au/amenities/",
+        "used_for": [
+          "Amenities",
+          "Services",
+          "Pet policy"
+        ]
+      },
+      {
+        "url": "https://easternsandsmotel.com.au/whats-near-by/",
+        "used_for": [
+          "Nearby attractions"
+        ]
+      },
+      {
+        "url": "https://easternsandsmotel.com.au/contact/",
+        "used_for": [
+          "Contact details",
+          "Official website opening hours"
+        ]
+      }
+    ],
+    "known_conflicts": [
+      "The direct-booking page lists info@easternsandsmotel.com.au, while the official website lists easternsands1@gmail.com.",
+      "The direct-booking page lists split reception hours ending at 20:30, while the official contact page lists opening time from 10:00 to 21:00."
+    ],
+    "notes": "Room prices and availability were observed for one example stay and must not be treated as permanent rates. Room-name features such as balcony and bay view are derived from the official room names. Services marked with an asterisk on the amenities page and the restaurant's current operation should be confirmed with the motel before the chatbot presents them as current guarantees."
+  }
+}

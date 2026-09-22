@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eastern Sands Motel — Comfortable Accommodation in Geelong</title>
+<meta name="description" content="Eastern Sands Motel offers comfortable accommodation in central Geelong, close to the waterfront, shopping, hospitals and dining.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ========================================
+   DESIGN TOKENS
+   ======================================== */
+:root {
+  --primary-text: #272333;
+  --secondary-text: #625F68;
+  --orange: #E85B12;
+  --yellow: #F7BC18;
+  --blue: #2879B8;
+  --dark-blue: #1F628F;
+  --pale-blue: #EAF4FA;
+  --light-grey: #F5F5F5;
+  --border-grey: #DDDDE1;
+  --white: #FFFFFF;
+  --dark-footer: #272333;
+
+  --max-width: 1280px;
+  --side-pad: 24px;
+  --menu-side-pad: 40px;
+  --section-pad-desktop: 110px;
+  --section-pad-mobile: 70px;
+  --radius: 12px;
+  --radius-sm: 10px;
+
+  --font: "Work Sans", sans-serif;
+}
+
+/* ========================================
+   RESET & BASE
+   ======================================== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 400;
+  color: var(--primary-text);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { text-decoration: none; color: inherit; }
+button { font-family: var(--font); cursor: pointer; border: none; background: none; }
+ul, ol { list-style: none; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--side-pad);
+  padding-right: var(--side-pad);
+}
+
+/* ========================================
+   TYPOGRAPHY CLASSES
+   ======================================== */
+.hero-title {
+  font-size: clamp(40px, 5.2vw, 64px);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.section-title {
+  font-family: "Work Sans", sans-serif;
+  font-style: normal;
+  font-size: 32px;
+  line-height: 46px;
+  font-weight: 600;
+  color: rgb(39, 35, 51);
+  letter-spacing: -0.02em;
+}
+.card-title {
+  font-family: "Work Sans", sans-serif;
+  font-style: normal;
+  font-size: 32px;
+  line-height: 46px;
+  font-weight: 600;
+  color: rgb(39, 35, 51);
+  letter-spacing: -0.02em;
+}
+.body-text {
+  font-size: 16px;
+  line-height: 1.72;
+  font-weight: 400;
+  color: var(--secondary-text);
+}
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--orange);
+  margin-bottom: 14px;
+  display: block;
+}
+
+/* ========================================
+   BUTTONS
+   ======================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+.btn svg { transition: transform 0.25s ease; }
+.btn:hover svg { transform: translateX(3px); }
+.btn-blue {
+  background: var(--blue);
+  color: var(--white);
+}
+.btn-blue:hover { background: var(--dark-blue); }
+.btn-outline-white {
+  background: transparent;
+  color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.6);
+}
+.btn-outline-white:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: var(--white);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--primary-text);
+  border: 1.5px solid var(--border-grey);
+}
+.btn-outline:hover {
+  border-color: var(--primary-text);
+  background: var(--light-grey);
+}
+.btn-orange {
+  background: var(--orange);
+  color: var(--white);
+}
+.btn-orange:hover { background: #d04f0e; }
+.btn-sm {
+  font-size: 14px;
+  padding: 10px 20px;
+}
+.arrow-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ========================================
+   SECTION UTILITY
+   ======================================== */
+.section {
+  padding-top: var(--section-pad-desktop);
+  padding-bottom: var(--section-pad-desktop);
+}
+.section--grey { background: var(--light-grey); }
+.section--pale-blue { background: var(--pale-blue); }
+.section-header { margin-bottom: 56px; }
+.section-header-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* ========================================
+   1. HEADER
+   ======================================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 84px;
+  z-index: 100;
+  transition: all 0.35s ease;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.site-header--transparent {
+  background: transparent;
+}
+.site-header--solid {
+  background: var(--white);
+  border-bottom: 1px solid var(--border-grey);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+.header-logo {
+  display: flex;
+  align-items: center;
+  z-index: 2;
+  padding: 0;
+  border-radius: 0;
+  transition: none;
+}
+.header-logo-img {
+  height: 68px;
+  width: auto;
+}
+.site-header--transparent .header-logo {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.site-header--transparent .header-logo-img {
+  filter: none;
+}
+.site-header--solid .header-logo {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.site-header--solid .header-logo-img {
+  filter: none;
+}
+.fullscreen-nav .header-logo-img {
+  filter: none;
+}
+
+.header-actions { display: flex; align-items: center; gap: 12px; }
+.header-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 48px;
+  padding: 0 26px;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+.header-pill-btn svg { transition: transform 0.25s ease; }
+.header-pill-btn:hover svg { transform: translate(2px, 2px); }
+
+/* Primary pill — blue */
+.site-header--transparent .header-pill--primary {
+  background: var(--blue);
+  color: var(--white);
+}
+.site-header--transparent .header-pill--primary:hover { background: var(--dark-blue); }
+.site-header--solid .header-pill--primary {
+  background: var(--blue);
+  color: var(--white);
+}
+.site-header--solid .header-pill--primary:hover { background: var(--dark-blue); }
+
+/* Secondary pill — outlined */
+.site-header--transparent .header-pill--secondary {
+  background: rgba(255,255,255,0.08);
+  color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.35);
+}
+.site-header--transparent .header-pill--secondary:hover {
+  background: rgba(255,255,255,0.15);
+  border-color: rgba(255,255,255,0.6);
+}
+.site-header--solid .header-pill--secondary {
+  background: transparent;
+  color: var(--primary-text);
+  border: 1.5px solid var(--border-grey);
+}
+.site-header--solid .header-pill--secondary:hover {
+  background: var(--light-grey);
+  border-color: #bbb;
+}
+
+@media (max-width: 640px) {
+  .header-pill-btn { display: none; }
+}
+
+.hamburger-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+.site-header--transparent .hamburger-btn { border: 1.5px solid rgba(255,255,255,0.4); }
+.site-header--transparent .hamburger-btn:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.7); }
+.site-header--solid .hamburger-btn { border: 1.5px solid var(--border-grey); }
+.site-header--solid .hamburger-btn:hover { background: var(--light-grey); }
+.hamburger-icon { display: flex; flex-direction: column; gap: 5px; }
+.hamburger-icon span {
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+.site-header--transparent .hamburger-icon span { background: var(--white); }
+.site-header--solid .hamburger-icon span { background: var(--primary-text); }
+
+/* ========================================
+   FLOATING AI CTA
+   ======================================== */
+.floating-ai-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 140;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 0 18px 0 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--blue), var(--dark-blue));
+  color: var(--white);
+  box-shadow: 0 16px 34px rgba(31,98,143,0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+.floating-ai-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 42px rgba(31,98,143,0.34);
+}
+.floating-ai-btn-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.16);
+  flex-shrink: 0;
+}
+.floating-ai-btn-icon svg { width: 18px; height: 18px; }
+.floating-ai-btn-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.floating-ai-btn-text strong { font-size: 15px; font-weight: 700; }
+.floating-ai-btn-text span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.82;
+}
+
+
+
+/* ========================================
+   2. HERO — Kea Lodge style
+   ======================================== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 80px;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('assets/banner/hero-banner.png') center/cover no-repeat;
+  z-index: 0;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(12, 18, 30, 0.62) 0%,
+    rgba(18, 25, 40, 0.42) 28%,
+    rgba(23, 25, 38, 0.48) 58%,
+    rgba(24, 20, 34, 0.72) 100%
+  );
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.hero .hero-title {
+  color: var(--white);
+  max-width: 680px;
+  margin-bottom: 20px;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-shadow: 0 10px 26px rgba(0, 0, 0, 0.24);
+}
+.hero-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.9);
+  max-width: 520px;
+  margin-bottom: 34px;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+.hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+/* Hero pill CTA buttons — Kea Lodge style */
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 16px 30px;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+.hero-pill svg { transition: transform 0.25s ease; }
+.hero-pill:hover svg { transform: translate(2px, 2px); }
+.hero-pill--primary {
+  background: var(--blue);
+  color: var(--white);
+}
+.hero-pill--primary:hover { background: var(--dark-blue); }
+.hero-pill--secondary {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.hero-pill--secondary:hover {
+  background: rgba(255,255,255,0.18);
+  border-color: rgba(255,255,255,0.55);
+}
+
+/* ========================================
+   4. WELCOME SECTION
+   ======================================== */
+.welcome { background: var(--white); }
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.welcome-images {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 16px;
+  align-items: start;
+}
+.welcome-img-main {
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+.welcome-img-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.welcome-img-secondary {
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  margin-top: 60px;
+}
+.welcome-img-secondary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.welcome-content .eyebrow {
+  color: var(--orange);
+  margin-bottom: 18px;
+}
+.welcome-title {
+  font-family: "Work Sans", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 46px;
+  letter-spacing: -0.02em;
+  color: rgb(39, 35, 51);
+  max-width: 560px;
+  margin-bottom: 22px;
+}
+.welcome-content .body-text {
+  max-width: 620px;
+  font-size: 17px;
+  line-height: 1.82;
+  margin-bottom: 32px;
+}
+@media (max-width: 768px) {
+  .welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .welcome-title {
+    font-size: clamp(38px, 10vw, 52px);
+    line-height: 1.14;
+  }
+  .welcome-content .body-text {
+    font-size: 16px;
+    line-height: 1.74;
+  }
+}
+
+/* ========================================
+   5. ACCOMMODATION SECTION
+   ======================================== */
+.accommodation { background: var(--light-grey); }
+.room-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.room-cards-row2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 28px;
+  max-width: 66.66%;
+}
+@media (max-width: 1024px) {
+  .room-cards { grid-template-columns: repeat(2, 1fr); }
+  .room-cards-row2 { max-width: 100%; grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .room-cards { grid-template-columns: 1fr; }
+  .room-cards-row2 { grid-template-columns: 1fr; max-width: 100%; }
+}
+.room-card {
+  background: var(--white);
+  border: 1px solid rgba(39,35,51,0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+}
+.room-card:hover {
+  border-color: rgba(40,121,184,0.18);
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.1);
+  transform: translateY(-3px);
+}
+.room-card-img {
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+.room-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.room-card:hover .room-card-img img { transform: scale(1.04); }
+.room-card-body { padding: 24px 24px 26px; }
+.room-card-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--orange);
+  margin-bottom: 8px;
+}
+.room-card-body .card-title { margin-bottom: 8px; }
+.room-card-desc {
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--secondary-text);
+  margin-bottom: 18px;
+}
+.room-card-meta {
+  display: flex;
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-grey);
+  margin-bottom: 20px;
+}
+.room-card-meta span {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--secondary-text);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.room-card-meta .meta-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--blue);
+}
+.room-card-price {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary-text);
+  margin-bottom: 20px;
+}
+.room-card-price small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--secondary-text);
+}
+.room-card-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.room-card-actions .btn { font-size: 13.5px; padding: 10px 18px; }
+.room-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  transition: color 0.2s;
+}
+.room-link:hover { color: var(--dark-blue); text-decoration: underline; }
+
+
+/* ========================================
+   6. LOCATION BANNER
+   ======================================== */
+.location-banner {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.location-banner-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.pexels.com/photos/10754517/pexels-photo-10754517.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1200&w=2000') center/cover no-repeat;
+}
+.location-banner-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(31,27,46,0.85) 0%, rgba(31,27,46,0.45) 100%);
+}
+.location-banner .container {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  margin: 0;
+  margin-left: max(calc((100vw - var(--max-width)) / 2), var(--side-pad));
+  padding: 80px 0;
+}
+.location-banner .eyebrow { color: var(--yellow); }
+.location-banner .section-title { color: var(--white); margin-bottom: 16px; }
+.location-banner .body-text { color: rgba(255,255,255,0.78); margin-bottom: 32px; }
+.location-banner .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+/* ========================================
+   7. AMENITIES SECTION
+   ======================================== */
+.amenities { background: var(--white); }
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.amenity-card {
+  background: var(--white);
+  border: 1px solid rgba(39,35,51,0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+}
+.amenity-card:hover {
+  border-color: rgba(40,121,184,0.16);
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+.amenity-card-img {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+.amenity-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.amenity-card:hover .amenity-card-img img { transform: scale(1.04); }
+.amenity-card-body { padding: 22px 24px 24px; }
+.amenity-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--pale-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  margin-top: -36px;
+  position: relative;
+  z-index: 2;
+  border: 2px solid var(--white);
+}
+.amenity-icon svg {
+  width: 20px;
+  height: 20px;
+  color: var(--blue);
+}
+.amenity-card-body .card-title {
+  font-size: 21px;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+.amenity-card-body p {
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--secondary-text);
+}
+@media (max-width: 900px) {
+  .amenities-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  .amenities-grid { grid-template-columns: 1fr; }
+}
+
+/* ========================================
+   8. WHY CHOOSE US
+   ======================================== */
+.why-us { background: var(--light-grey); }
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.why-card {
+  background: var(--white);
+  border: 1px solid rgba(39,35,51,0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+}
+.why-card:hover {
+  border-color: rgba(40,121,184,0.16);
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+.why-card-img {
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+.why-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.why-card:hover .why-card-img img { transform: scale(1.04); }
+.why-card-body { padding: 24px 24px 26px; }
+.why-card-body .room-card-label { margin-bottom: 6px; }
+.why-card-body .card-title { font-size: 22px; line-height: 1.32; margin-bottom: 10px; }
+.why-card-body p {
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--secondary-text);
+  margin-bottom: 16px;
+}
+.why-card-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.why-card-link:hover { color: var(--dark-blue); }
+
+@media (max-width: 900px) {
+  .why-us-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  .why-us-grid { grid-template-columns: 1fr; }
+}
+
+/* ========================================
+   9. NEARBY ATTRACTIONS
+   ======================================== */
+.nearby { background: var(--white); }
+.nearby-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.nearby-card {
+  display: block;
+  padding: 0 0 8px;
+  border-radius: 16px;
+  transition: transform 0.3s;
+}
+.nearby-card:hover { transform: translateY(-2px); }
+.nearby-card-img {
+  aspect-ratio: 4/3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+.nearby-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.nearby-card:hover .nearby-card-img img { transform: scale(1.04); }
+.nearby-card .room-card-label { margin-bottom: 6px; }
+.nearby-card .card-title { font-size: 22px; line-height: 1.32; margin-bottom: 8px; }
+.nearby-card p {
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--secondary-text);
+  margin-bottom: 12px;
+}
+.nearby-card .why-card-link { font-size: 13.5px; }
+
+@media (max-width: 900px) {
+  .nearby-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  .nearby-grid { grid-template-columns: 1fr; }
+}
+
+/* ========================================
+   10. GUEST REVIEWS
+   ======================================== */
+.reviews { background: var(--pale-blue); }
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.review-card {
+  background: var(--white);
+  border: 1px solid var(--border-grey);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+}
+.review-quote-icon {
+  width: 36px;
+  height: 36px;
+  color: var(--orange);
+  margin-bottom: 16px;
+}
+.review-stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 18px;
+}
+.review-stars svg {
+  width: 18px;
+  height: 18px;
+  color: var(--blue);
+  fill: var(--blue);
+}
+.review-text {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--secondary-text);
+  margin-bottom: 24px;
+  font-style: italic;
+}
+.review-author {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-text);
+}
+.review-platform {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--secondary-text);
+  margin-left: 4px;
+}
+
+@media (max-width: 900px) {
+  .reviews-grid { grid-template-columns: 1fr; }
+}
+
+/* ========================================
+   11. FINAL CTA
+   ======================================== */
+.final-cta {
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.final-cta-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1742000020093-4169ee7c47e3?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000') center/cover no-repeat;
+}
+.final-cta-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(31,27,46,0.7);
+}
+.final-cta .container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+.final-cta .eyebrow { color: var(--yellow); }
+.final-cta .section-title { color: var(--white); margin-bottom: 14px; }
+.final-cta .body-text { color: rgba(255,255,255,0.78); max-width: 560px; margin: 0 auto 32px; }
+.final-cta .hero-buttons { justify-content: center; }
+
+/* ========================================
+   12. FOOTER
+   ======================================== */
+.footer-upper {
+  background: var(--white);
+  border-top: 1px solid var(--border-grey);
+  padding: 64px 0 48px;
+}
+.footer-upper-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+.footer-brand .header-logo-text {
+  color: var(--primary-text);
+  font-size: 20px;
+  margin-bottom: 16px;
+  display: block;
+}
+.footer-contact-item {
+  font-size: 14px;
+  color: var(--secondary-text);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.footer-contact-item a { color: var(--blue); }
+.footer-contact-item a:hover { text-decoration: underline; }
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.footer-social a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border-grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--secondary-text);
+  transition: all 0.2s;
+}
+.footer-social a:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--white);
+}
+.footer-social a svg { width: 16px; height: 16px; }
+.footer-nav-heading {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--orange);
+  margin-bottom: 18px;
+}
+.footer-nav li { margin-bottom: 10px; }
+.footer-nav a {
+  font-size: 14.5px;
+  color: var(--secondary-text);
+  transition: color 0.2s;
+}
+.footer-nav a:hover { color: var(--blue); }
+
+.footer-lower {
+  background: var(--dark-footer);
+  padding: 22px 0;
+}
+.footer-lower .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-copyright {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+}
+.footer-copyright a { color: rgba(255,255,255,0.65); }
+.footer-copyright a:hover { color: var(--white); }
+.footer-legal {
+  display: flex;
+  gap: 20px;
+}
+.footer-legal a {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  transition: color 0.2s;
+}
+.footer-legal a:hover { color: var(--white); }
+
+@media (max-width: 768px) {
+  .footer-upper-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .footer-upper-grid { grid-template-columns: 1fr; }
+  .footer-lower .container { flex-direction: column; text-align: center; }
+}
+
+/* ========================================
+   FULLSCREEN NAVIGATION
+   ======================================== */
+.fullscreen-nav {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease, visibility 0s linear 0.45s;
+}
+.fullscreen-nav.is-open {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.45s ease, visibility 0s linear 0s;
+}
+.fullscreen-nav-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: scale(1.05);
+  transition: opacity 0.45s ease, transform 0.6s ease;
+}
+.fullscreen-nav-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.fullscreen-nav.is-open .fullscreen-nav-bg {
+  opacity: 1;
+  transform: scale(1);
+}
+.fullscreen-nav-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(39,35,51,0.58);
+}
+.fullscreen-nav-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+.fullscreen-nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 84px;
+  flex-shrink: 0;
+  padding: 0;
+  width: min(var(--max-width), calc(100% - 2 * var(--menu-side-pad)));
+  margin: 0 auto;
+}
+.fullscreen-nav-header .header-logo-text { color: var(--white); }
+.fullscreen-nav-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+.fullscreen-nav-header-actions .header-pill-btn,
+.fullscreen-nav-header-actions .btn,
+.fullscreen-nav-header-actions .close-btn {
+  flex: 0 0 auto;
+}
+.close-btn {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  transition: all 0.2s;
+}
+.close-btn:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.7);
+}
+.close-btn svg { width: 20px; height: 20px; }
+
+.fullscreen-nav-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 18px 0;
+  width: min(var(--max-width), calc(100% - 2 * var(--menu-side-pad)));
+  margin: 0 auto;
+}
+.fullscreen-nav-body > div {
+  width: 100%;
+  max-width: 720px;
+  margin: auto 0;
+}
+.fullscreen-nav-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 100px;
+  width: 100%;
+}
+.fullscreen-nav-link {
+  display: block;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: rgba(255,255,255,0.88);
+  padding: 10px 0;
+  text-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  transition: color 0.2s, transform 0.2s;
+  transform: translateY(16px);
+  opacity: 0;
+}
+.fullscreen-nav.is-open .fullscreen-nav-link {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fullscreen-nav-link:hover { color: var(--orange); }
+.fullscreen-nav-link.is-active { color: var(--orange); }
+
+.fullscreen-nav-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 40px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: rgba(12, 18, 30, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.fullscreen-nav-secondary a {
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.96);
+  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  transition: color 0.2s, opacity 0.2s;
+}
+.fullscreen-nav-secondary a:hover { color: var(--white); opacity: 1; }
+
+.fullscreen-nav-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 0;
+  flex-shrink: 0;
+}
+.fullscreen-nav-footer .footer-social a {
+  border-color: rgba(255,255,255,0.25);
+  color: rgba(255,255,255,0.5);
+}
+.fullscreen-nav-footer .footer-social a:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+}
+
+/* staggered link animation */
+.fullscreen-nav.is-open .fullscreen-nav-link:nth-child(1) { transition: opacity 0.4s 0.1s, transform 0.4s 0.1s, color 0.2s; }
+.fullscreen-nav.is-open .fullscreen-nav-link:nth-child(2) { transition: opacity 0.4s 0.15s, transform 0.4s 0.15s, color 0.2s; }
+.fullscreen-nav.is-open .fullscreen-nav-link:nth-child(3) { transition: opacity 0.4s 0.2s, transform 0.4s 0.2s, color 0.2s; }
+.fullscreen-nav.is-open .fullscreen-nav-link:nth-child(4) { transition: opacity 0.4s 0.25s, transform 0.4s 0.25s, color 0.2s; }
+.fullscreen-nav.is-open .fullscreen-nav-link:nth-child(5) { transition: opacity 0.4s 0.3s, transform 0.4s 0.3s, color 0.2s; }
+
+/* ========================================
+   SCROLL REVEAL
+   ======================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========================================
+   MOBILE OVERRIDES
+   ======================================== */
+@media (max-width: 768px) {
+  .section {
+    padding-top: var(--section-pad-mobile);
+    padding-bottom: var(--section-pad-mobile);
+  }
+  .site-header {
+    height: 76px;
+  }
+  .site-header .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .header-logo-img {
+    height: 56px;
+  }
+  .header-actions {
+    gap: 10px;
+  }
+  .hero {
+    min-height: 92vh;
+    padding-bottom: 64px;
+  }
+  .hero .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .hero .hero-title {
+    max-width: 620px;
+    font-size: clamp(36px, 9vw, 52px);
+    line-height: 1.08;
+  }
+  .hero-desc {
+    max-width: 520px;
+    font-size: 15px;
+    margin-bottom: 28px;
+  }
+  .hero-buttons {
+    gap: 12px;
+  }
+  .hero-pill {
+    width: 100%;
+    justify-content: center;
+    padding: 15px 24px;
+  }
+  .section-header { margin-bottom: 40px; }
+  .welcome-images {
+    grid-template-columns: 1fr 1fr;
+  }
+  .welcome-img-secondary { margin-top: 0; }
+  .location-banner .container {
+    margin-left: var(--side-pad);
+    padding: 60px 0;
+  }
+  .fullscreen-nav-inner {
+    padding: 0;
+  }
+  .fullscreen-nav-header {
+    height: 76px;
+    min-height: 76px;
+    padding: 0;
+    align-items: center;
+    gap: 16px;
+    width: calc(100% - 48px);
+  }
+  .fullscreen-nav-header-actions {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .fullscreen-nav-header-actions .header-pill-btn,
+  .fullscreen-nav-header-actions .btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+  .fullscreen-nav-body {
+    align-items: flex-start;
+    padding: 28px 0 18px;
+    width: calc(100% - 48px);
+  }
+  .fullscreen-nav-columns {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    max-width: 100%;
+  }
+  .fullscreen-nav-link {
+    font-size: clamp(22px, 8vw, 30px);
+    padding: 8px 0;
+  }
+  .card-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .fullscreen-nav-secondary {
+    flex-wrap: wrap;
+    gap: 14px 18px;
+    margin-top: 28px;
+  }
+  .fullscreen-nav-footer {
+    padding: 18px 0 24px;
+  }
+  .floating-ai-btn {
+    right: 18px;
+    bottom: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header {
+    height: 72px;
+  }
+  .header-logo-img {
+    height: 48px;
+  }
+  .hero {
+    min-height: 88vh;
+    justify-content: flex-end;
+  }
+  .hero .hero-title {
+    font-size: clamp(32px, 10.5vw, 42px);
+    margin-bottom: 18px;
+  }
+  .hero-desc {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .hero-pill {
+    font-size: 15px;
+  }
+  .fullscreen-nav-header {
+    min-height: 72px;
+    padding: 0;
+    flex-direction: column;
+  }
+  .fullscreen-nav-header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .fullscreen-nav-header-actions .header-pill-btn,
+  .fullscreen-nav-header-actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .close-btn {
+    width: 44px;
+    height: 44px;
+  }
+  .fullscreen-nav-link {
+    font-size: clamp(20px, 8vw, 26px);
+  }
+  .fullscreen-nav-secondary a {
+    font-size: 14px;
+  }
+  .floating-ai-btn {
+    right: 14px;
+    bottom: 14px;
+    min-height: 50px;
+    padding-right: 16px;
+  }
+  .floating-ai-btn-text span {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header site-header--transparent" id="siteHeader">
+  <div class="container">
+    <a href="#" class="header-logo">
+      <img src="assets/logo.png" alt="Eastern Sands Motel" class="header-logo-img">
+    </a>
+    <div class="header-actions">
+      <a href="contact.html" class="header-pill-btn header-pill--primary">Book Your Stay <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="12" y2="12"/><polyline points="5,12 12,12 12,5"/></svg></a>
+      <a href="contact.html" class="header-pill-btn header-pill--secondary">Contact Us <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="12" y2="12"/><polyline points="5,12 12,12 12,5"/></svg></a>
+      <button class="hamburger-btn" id="menuOpen" aria-label="Open menu">
+        <span class="hamburger-icon">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ FULLSCREEN NAV ============ -->
+<div class="fullscreen-nav" id="fullscreenNav" role="dialog" aria-modal="true" aria-label="Main menu">
+  <div class="fullscreen-nav-bg">
+    <img src="assets/banner/hero-banner1.jpg" alt="">
+  </div>
+  <div class="fullscreen-nav-inner">
+    <div class="fullscreen-nav-header">
+      <a href="#" class="header-logo">
+        <img src="assets/logo.png" alt="Eastern Sands Motel" class="header-logo-img">
+      </a>
+      <div class="fullscreen-nav-header-actions">
+        <a href="contact.html" class="header-pill-btn header-pill--primary" style="background:var(--blue);color:#fff;">Book Your Stay</a>
+        <a href="contact.html" class="btn btn-outline-white btn-sm" style="border-radius:50px;">Contact Us</a>
+        <button class="close-btn" id="menuClose" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="fullscreen-nav-body">
+      <div>
+        <div class="fullscreen-nav-columns">
+          <div>
+            <a href="#" class="fullscreen-nav-link is-active">Home</a>
+            <a href="#accommodation" class="fullscreen-nav-link">Accommodation</a>
+            <a href="#amenities" class="fullscreen-nav-link">Amenities</a>
+            <a href="#nearby" class="fullscreen-nav-link">What's Nearby</a>
+            <a href="gallery.html" class="fullscreen-nav-link">Gallery</a>
+            <a href="chat.html" class="fullscreen-nav-link">AI Concierge</a>
+          </div>
+          <div>
+            <a href="about.html" class="fullscreen-nav-link">About Us</a>
+            <a href="about.html" class="fullscreen-nav-link">Business Stays</a>
+            <a href="contact.html" class="fullscreen-nav-link">Group Bookings</a>
+            <a href="contact.html" class="fullscreen-nav-link">Contact Us</a>
+            <a href="contact.html" class="fullscreen-nav-link">Book Now</a>
+          </div>
+        </div>
+        <div class="fullscreen-nav-secondary">
+          <a href="#">Special Offers</a>
+          <a href="#">FAQs</a>
+          <a href="#">Guest Reviews</a>
+        </div>
+      </div>
+    </div>
+    <div class="fullscreen-nav-footer">
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 2. HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" role="img" aria-label="Eastern Sands Motel exterior at dusk"></div>
+  <div class="container">
+    <h1 class="hero-title">Comfortable Stays in the Heart of Geelong</h1>
+    <p class="hero-desc">Stay close to Geelong Waterfront, shopping, restaurants, hospitals and major local attractions.</p>
+    <div class="hero-buttons">
+      <a href="contact.html" class="hero-pill hero-pill--primary">Book Your Stay <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="12" y2="12"/><polyline points="5,12 12,12 12,5"/></svg></a>
+      <a href="#accommodation" class="hero-pill hero-pill--secondary">Accommodation <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="12" y2="12"/><polyline points="5,12 12,12 12,5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 4. WELCOME ============ -->
+<section class="section welcome reveal" id="welcome">
+  <div class="container">
+    <div class="welcome-grid">
+      <div class="welcome-images">
+        <div class="welcome-img-main">
+          <img src="assets/rooms/Deluxe_bay_view.webp" alt="Deluxe bay view room at Eastern Sands Motel" loading="lazy">
+        </div>
+        <div class="welcome-img-secondary">
+          <img src="https://images.unsplash.com/photo-1742000019757-a9c0bf15e619?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Geelong waterfront park" loading="lazy">
+        </div>
+      </div>
+      <div class="welcome-content">
+        <span class="eyebrow">Welcome to Eastern Sands Motel</span>
+        <h2 class="welcome-title">Comfortable stays with everything close by</h2>
+        <p class="body-text">Eastern Sands is located in the heart of Geelong, only 100 metres to the shopping centres, 100 metres to Geelong's beautiful waterfront, and 200 metres to Geelong hospitals. Each room has cable TV. Whether travelling for business, leisure or a weekend escape, everything you need is within easy reach.</p>
+        <a href="#" class="btn btn-outline">Discover Our Motel <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. ACCOMMODATION ============ -->
+<section class="section accommodation reveal" id="accommodation">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">Where to Stay</span>
+          <h2 class="section-title">Find the right room for your visit</h2>
+        </div>
+        <a href="accommodation.html" class="btn btn-outline btn-sm">Explore All <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+      </div>
+    </div>
+    <div class="room-cards">
+      <!-- Standard Room -->
+      <div class="room-card">
+        <div class="room-card-img">
+          <img src="assets/rooms/satandard_room_img.webp" alt="Standard Room" loading="lazy">
+        </div>
+        <div class="room-card-body">
+          <p class="room-card-label">Standard</p>
+          <h3 class="card-title">Standard Room</h3>
+          <p class="room-card-desc">A comfortable room with queen bed and single bed, ideal for couples or small groups visiting Geelong.</p>
+          <p class="room-card-price">From $150 <small>per night</small></p>
+          <div class="room-card-meta">
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v-2a2 2 0 012-2h4a2 2 0 012 2v2"/></svg> 1 Queen + 1 Single</span>
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> Max 3 guests</span>
+          </div>
+          <div class="room-card-actions">
+            <a href="accommodation.html" class="btn btn-blue btn-sm">View Room</a>
+            <a href="contact.html" class="room-link">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deluxe Queen Balcony -->
+      <div class="room-card">
+        <div class="room-card-img">
+          <img src="assets/rooms/Deluxe_queen_balcony.webp" alt="Deluxe Queen Balcony room" loading="lazy">
+        </div>
+        <div class="room-card-body">
+          <p class="room-card-label">Deluxe</p>
+          <h3 class="card-title">Deluxe Queen Balcony</h3>
+          <p class="room-card-desc">A queen room with private balcony, perfect for couples looking for a premium stay in Geelong.</p>
+          <p class="room-card-price">From $160 <small>per night</small></p>
+          <div class="room-card-meta">
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v-2a2 2 0 012-2h4a2 2 0 012 2v2"/></svg> 1 Queen Bed</span>
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> Max 2 guests</span>
+          </div>
+          <div class="room-card-actions">
+            <a href="accommodation.html" class="btn btn-blue btn-sm">View Room</a>
+            <a href="contact.html" class="room-link">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deluxe Bay View -->
+      <div class="room-card">
+        <div class="room-card-img">
+          <img src="assets/rooms/Deluxe_bay_view.webp" alt="Deluxe Bay View room" loading="lazy">
+        </div>
+        <div class="room-card-body">
+          <p class="room-card-label">Deluxe</p>
+          <h3 class="card-title">Deluxe Bay View</h3>
+          <p class="room-card-desc">Enjoy bay views from your room with queen and single bed, close to the Geelong waterfront.</p>
+          <p class="room-card-price">From $165 <small>per night</small></p>
+          <div class="room-card-meta">
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v-2a2 2 0 012-2h4a2 2 0 012 2v2"/></svg> 1 Queen + 1 Single</span>
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> Max 3 guests</span>
+          </div>
+          <div class="room-card-actions">
+            <a href="accommodation.html" class="btn btn-blue btn-sm">View Room</a>
+            <a href="contact.html" class="room-link">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="room-cards-row2">
+      <!-- Standard Family Room Queen -->
+      <div class="room-card">
+        <div class="room-card-img">
+          <img src="assets/rooms/Family_bay_view.webp" alt="Standard Family Room Queen" loading="lazy">
+        </div>
+        <div class="room-card-body">
+          <p class="room-card-label">Family</p>
+          <h3 class="card-title">Standard Family Room Queen</h3>
+          <p class="room-card-desc">A spacious family room ideal for families visiting Geelong for holidays, events or hospital visits.</p>
+          <p class="room-card-price">From $175 <small>per night</small></p>
+          <div class="room-card-meta">
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v-2a2 2 0 012-2h4a2 2 0 012 2v2"/></svg> Multiple Beds</span>
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> Max 4 guests</span>
+          </div>
+          <div class="room-card-actions">
+            <a href="accommodation.html" class="btn btn-blue btn-sm">View Room</a>
+            <a href="contact.html" class="room-link">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <!-- Family Bay View -->
+      <div class="room-card">
+        <div class="room-card-img">
+          <img src="assets/rooms/Family_bay_view.webp" alt="Family Bay View room" loading="lazy">
+        </div>
+        <div class="room-card-body">
+          <p class="room-card-label">Family</p>
+          <h3 class="card-title">Family Bay View</h3>
+          <p class="room-card-desc">Our largest room with bay views, queen bed and three single beds — perfect for families and groups.</p>
+          <p class="room-card-price">From $260 <small>per night</small></p>
+          <div class="room-card-meta">
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/><path d="M6 8v-2a2 2 0 012-2h4a2 2 0 012 2v2"/></svg> 1 Queen + 3 Single</span>
+            <span><svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> Max 5 guests</span>
+          </div>
+          <div class="room-card-actions">
+            <a href="accommodation.html" class="btn btn-blue btn-sm">View Room</a>
+            <a href="contact.html" class="room-link">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. LOCATION BANNER ============ -->
+<section class="location-banner reveal">
+  <div class="location-banner-bg" role="img" aria-label="Geelong waterfront panorama"></div>
+  <div class="container">
+    <span class="eyebrow">Explore Geelong</span>
+    <h2 class="section-title">Everything Geelong has to offer is close to your room</h2>
+    <p class="body-text">Walk to the waterfront, restaurants, shopping, hospitals and some of Geelong's most popular attractions.</p>
+    <div class="hero-buttons">
+      <a href="#nearby" class="btn btn-blue">Explore Nearby <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+      <a href="#" class="btn btn-outline-white">Get Directions <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. AMENITIES ============ -->
+<section class="section amenities reveal" id="amenities">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Motel Amenities</span>
+      <h2 class="section-title">Everything you need for a comfortable stay</h2>
+    </div>
+    <div class="amenities-grid">
+      <div class="amenity-card">
+        <div class="amenity-card-img"><img src="https://images.unsplash.com/photo-1567497885890-361710120b6c?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Geelong streetscape near Eastern Sands Motel" loading="lazy"></div>
+        <div class="amenity-card-body">
+          <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M1.42 9a16 16 0 0121.16 0"/><path d="M8.53 16.11a6 6 0 016.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+          <h3 class="card-title">Free High-Speed Wi-Fi</h3>
+          <p>Stay connected throughout your visit with complimentary wireless internet in every room.</p>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <div class="amenity-card-img"><img src="https://images.unsplash.com/photo-1742000019757-a9c0bf15e619?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Geelong waterfront park near the motel" loading="lazy"></div>
+        <div class="amenity-card-body">
+          <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+          <h3 class="card-title">Free Onsite Parking</h3>
+          <p>Convenient parking right at your door, available at no extra cost for all guests.</p>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <div class="amenity-card-img"><img src="assets/rooms/Deluxe_queen_balcony.webp" alt="Comfortable bedding" loading="lazy"></div>
+        <div class="amenity-card-body">
+          <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 012 2v10"/><path d="M2 17h20"/></svg></div>
+          <h3 class="card-title">Comfortable Bedding</h3>
+          <p>Quality linen and pillows designed for a restful sleep after a day exploring Geelong.</p>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <div class="amenity-card-img"><img src="assets/rooms/satandard_room_img.webp" alt="Air conditioning in guest room" loading="lazy"></div>
+        <div class="amenity-card-body">
+          <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/></svg></div>
+          <h3 class="card-title">Air Conditioning</h3>
+          <p>Individual climate control in every room to keep you comfortable in any season.</p>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <div class="amenity-card-img"><img src="assets/rooms/Deluxe_bay_view.webp" alt="Tea and coffee facilities in room" loading="lazy"></div>
+        <div class="amenity-card-body">
+          <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+          <h3 class="card-title">Tea &amp; Coffee Facilities</h3>
+          <p>Complimentary tea and coffee making facilities included in every room for your convenience.</p>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <div class="amenity-card-img"><img src="https://images.unsplash.com/photo-1681882289595-c535e3f43733?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Geelong Eastern Beach boardwalk" loading="lazy"></div>
+        <div class="amenity-card-body">
+          <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3 class="card-title">Central Geelong Location</h3>
+          <p>Walk to the waterfront, shops, restaurants and hospitals from your front door.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. WHY CHOOSE US ============ -->
+<section class="section why-us reveal" id="why-us">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Why Stay With Us</span>
+      <h2 class="section-title">A convenient and comfortable Geelong stay</h2>
+    </div>
+    <div class="why-us-grid">
+      <div class="why-card">
+        <div class="why-card-img"><img src="https://images.unsplash.com/photo-1742000020093-4169ee7c47e3?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Eastern Beach Road in Geelong" loading="lazy"></div>
+        <div class="why-card-body">
+          <p class="room-card-label">Location</p>
+          <h3 class="card-title">Central Location</h3>
+          <p>Positioned in the heart of Geelong, only 100 metres to shops, the waterfront and dining precincts.</p>
+          <a href="#" class="why-card-link">Learn more</a>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-card-img"><img src="assets/rooms/Deluxe_bay_view.webp" alt="Comfortable rooms" loading="lazy"></div>
+        <div class="why-card-body">
+          <p class="room-card-label">Comfort</p>
+          <h3 class="card-title">Comfortable Rooms</h3>
+          <p>Well-maintained rooms with quality bedding, air conditioning and all essential amenities for a restful stay.</p>
+          <a href="#accommodation" class="why-card-link">View rooms</a>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-card-img"><img src="https://images.unsplash.com/photo-1742000019757-a9c0bf15e619?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Geelong waterfront close to the motel" loading="lazy"></div>
+        <div class="why-card-body">
+          <p class="room-card-label">Service</p>
+          <h3 class="card-title">Friendly Local Service</h3>
+          <p>Locally run with a personal touch. Our team knows Geelong and can help with recommendations and directions.</p>
+          <a href="#" class="why-card-link">Contact us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. NEARBY ============ -->
+<section class="section nearby reveal" id="nearby">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">What's Nearby</span>
+      <h2 class="section-title">Discover Geelong from your doorstep</h2>
+    </div>
+    <div class="nearby-grid">
+      <a href="#" class="nearby-card">
+        <div class="nearby-card-img"><img src="https://unsplash.com/photos/XXkf4O_pS-o/download?force=true&w=1600" alt="Geelong Waterfront" loading="lazy"></div>
+        <p class="room-card-label">100m</p>
+        <h3 class="card-title">Geelong Waterfront</h3>
+        <p>A short walk to the stunning Geelong Waterfront, with its famous Bollards, playgrounds and walking paths.</p>
+        <span class="why-card-link">Learn more</span>
+      </a>
+      <a href="#" class="nearby-card">
+        <div class="nearby-card-img"><img src="https://unsplash.com/photos/VmXMSsZVuA4/download?force=true&w=1600" alt="Eastern Beach" loading="lazy"></div>
+        <p class="room-card-label">4 min walk</p>
+        <h3 class="card-title">Eastern Beach</h3>
+        <p>The iconic Eastern Beach swimming enclosure and boardwalk are minutes away on foot.</p>
+        <span class="why-card-link">Learn more</span>
+      </a>
+      <a href="#" class="nearby-card">
+        <div class="nearby-card-img"><img src="assets/westfield-geelong.png" alt="Westfield Geelong" loading="lazy"></div>
+        <p class="room-card-label">9 min walk</p>
+        <h3 class="card-title">Westfield Geelong</h3>
+        <p>Major retail, dining and essential services all within a few minutes' walk from the motel.</p>
+        <span class="why-card-link">Learn more</span>
+      </a>
+      <a href="#" class="nearby-card">
+        <div class="nearby-card-img"><img src="https://images.unsplash.com/photo-1517137879134-48acfbe3be13?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="GMHBA Stadium" loading="lazy"></div>
+        <p class="room-card-label">1.5km</p>
+        <h3 class="card-title">GMHBA Stadium</h3>
+        <p>Home of Geelong Cats AFL. A quick drive or pleasant walk along the waterfront to match days.</p>
+        <span class="why-card-link">Learn more</span>
+      </a>
+      <a href="#" class="nearby-card">
+        <div class="nearby-card-img"><img src="https://images.unsplash.com/photo-1742000020093-4169ee7c47e3?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Restaurants and cafes near Eastern Beach Road" loading="lazy"></div>
+        <p class="room-card-label">Nearby</p>
+        <h3 class="card-title">Restaurants &amp; Cafés</h3>
+        <p>Dozens of quality restaurants and cafés within walking distance along the waterfront and CBD.</p>
+        <span class="why-card-link">Learn more</span>
+      </a>
+      <a href="#" class="nearby-card">
+        <div class="nearby-card-img"><img src="https://images.unsplash.com/photo-1742000019757-a9c0bf15e619?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600" alt="Central Geelong near local hospitals" loading="lazy"></div>
+        <p class="room-card-label">200m</p>
+        <h3 class="card-title">Geelong Hospitals</h3>
+        <p>Convenient proximity to University Hospital Geelong and other major medical facilities.</p>
+        <span class="why-card-link">Learn more</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. GUEST REVIEWS ============ -->
+<section class="section reviews reveal" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">Guest Experiences</span>
+          <h2 class="section-title">What our guests say about their stay</h2>
+        </div>
+        <a href="#" class="btn btn-outline btn-sm">View All Reviews <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <svg class="review-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11 7H7a4 4 0 00-4 4v1a3 3 0 003 3h1a2 2 0 002-2v-1a2 2 0 00-2-2H5.5A2.5 2.5 0 018 7.5V7zm10 0h-4a4 4 0 00-4 4v1a3 3 0 003 3h1a2 2 0 002-2v-1a2 2 0 00-2-2h-1.5A2.5 2.5 0 0118 7.5V7z"/></svg>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">Great location right in the centre of Geelong. Clean rooms and friendly staff. Would definitely stay again on our next trip down the coast.</p>
+        <p class="review-author">Sarah M. <span class="review-platform">— Google</span></p>
+      </div>
+      <div class="review-card">
+        <svg class="review-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11 7H7a4 4 0 00-4 4v1a3 3 0 003 3h1a2 2 0 002-2v-1a2 2 0 00-2-2H5.5A2.5 2.5 0 018 7.5V7zm10 0h-4a4 4 0 00-4 4v1a3 3 0 003 3h1a2 2 0 002-2v-1a2 2 0 00-2-2h-1.5A2.5 2.5 0 0118 7.5V7z"/></svg>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">Stayed here while visiting family at the hospital. Could not have been more convenient. The room was spotless and had everything we needed. Very good value.</p>
+        <p class="review-author">David L. <span class="review-platform">— TripAdvisor</span></p>
+      </div>
+      <div class="review-card">
+        <svg class="review-quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11 7H7a4 4 0 00-4 4v1a3 3 0 003 3h1a2 2 0 002-2v-1a2 2 0 00-2-2H5.5A2.5 2.5 0 018 7.5V7zm10 0h-4a4 4 0 00-4 4v1a3 3 0 003 3h1a2 2 0 002-2v-1a2 2 0 00-2-2h-1.5A2.5 2.5 0 0118 7.5V7z"/></svg>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">Perfect base for exploring Geelong and the Great Ocean Road. Parking was free and right outside our room, which made things so easy. Highly recommend.</p>
+        <p class="review-author">Karen T. <span class="review-platform">— Google</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. FINAL CTA ============ -->
+<section class="final-cta reveal" id="contact">
+  <div class="final-cta-bg" role="img" aria-label="Geelong waterfront at evening"></div>
+  <div class="container">
+    <span class="eyebrow">Book Direct</span>
+    <h2 class="section-title">Ready for your Geelong stay?</h2>
+    <p class="body-text">Book directly with Eastern Sands Motel for convenient accommodation in the heart of the city.</p>
+    <div class="hero-buttons">
+      <a href="contact.html" class="btn btn-blue">Book Your Stay <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+      <a href="#" class="btn btn-outline-white">Contact Us <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9,4 13,8 9,12"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. FOOTER ============ -->
+<footer>
+  <div class="footer-upper">
+    <div class="container">
+      <div class="footer-upper-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.png"" alt="Eastern Sands Motel" style="height:52px;width:auto;margin-bottom:16px;">
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            1 Bellerine Street, Geelong VIC 3220
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:+61352215577">+61 (03) 5221 5577</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:EasternSands1@gmail.com">EasternSands1@gmail.com</a>
+          </div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-nav-heading">Stay</h4>
+          <ul class="footer-nav">
+            <li><a href="#accommodation">Accommodation</a></li>
+            <li><a href="room-standard.html">Standard Room</a></li>
+            <li><a href="room-deluxe-balcony.html">Deluxe Queen Balcony</a></li>
+            <li><a href="room-deluxe-bay.html">Deluxe Bay View</a></li>
+            <li><a href="room-family.html">Family Rooms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-nav-heading">Explore</h4>
+          <ul class="footer-nav">
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#nearby">What's Nearby</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">Business Stays</a></li>
+            <li><a href="contact.html">Group Bookings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-nav-heading">Support</h4>
+          <ul class="footer-nav">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html#faq">FAQs</a></li>
+            <li><a href="contact.html#reviews">Guest Reviews</a></li>
+            <li><a href="contact.html">Directions</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-lower">
+    <div class="container">
+      <p class="footer-copyright">&copy; 2026 Eastern Sands Motel. All rights reserved. Site by <a href="https://nexcel.com.au" target="_blank" rel="noopener">Nexcell Digital</a></p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ JAVASCRIPT ============ -->
+<script>
+(function() {
+  'use strict';
+
+  /* ---- Sticky header ---- */
+  const header = document.getElementById('siteHeader');
+  let lastScroll = 0;
+  function updateHeader() {
+    const scrollY = window.scrollY;
+    if (scrollY > 80) {
+      header.classList.remove('site-header--transparent');
+      header.classList.add('site-header--solid');
+    } else {
+      header.classList.remove('site-header--solid');
+      header.classList.add('site-header--transparent');
+    }
+    lastScroll = scrollY;
+  }
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
+
+  /* ---- Fullscreen nav ---- */
+  const nav = document.getElementById('fullscreenNav');
+  const openBtn = document.getElementById('menuOpen');
+  const closeBtn = document.getElementById('menuClose');
+  let focusTrap = null;
+
+  function openMenu() {
+    nav.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+    // focus trap
+    const focusable = nav.querySelectorAll('a, button, [tabindex]');
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    focusTrap = function(e) {
+      if (e.key === 'Tab') {
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+    nav.addEventListener('keydown', focusTrap);
+  }
+
+  function closeMenu() {
+    nav.classList.remove('is-open');
+    document.body.style.overflow = '';
+    if (focusTrap) nav.removeEventListener('keydown', focusTrap);
+    openBtn.focus();
+  }
+
+  openBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) closeMenu();
+  });
+  // close on link click
+  nav.querySelectorAll('.fullscreen-nav-link, .fullscreen-nav-secondary a').forEach(function(link) {
+    link.addEventListener('click', closeMenu);
+  });
+
+  /* ---- Scroll reveal ---- */
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(function(el) { observer.observe(el); });
+
+})();
+</script>
+<a href="chat.html" class="floating-ai-btn" aria-label="Open AI Concierge chat">
+  <span class="floating-ai-btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 01-4 4H8l-5 3V7a4 4 0 014-4h10a4 4 0 014 4z"/><path d="M8.5 10.5h7"/><path d="M8.5 14h4.5"/></svg></span>
+  <span class="floating-ai-btn-text"><strong>Ask AI</strong><span>Instant help</span></span>
+</a>
+</body>
+</html>

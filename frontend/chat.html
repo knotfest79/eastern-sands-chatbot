@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Concierge — Eastern Sands Motel, Geelong</title>
+<meta name="description" content="Chat with our AI concierge for instant answers about rooms, rates, local attractions, and booking at Eastern Sands Motel, Geelong.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="chat-page-body">
+
+<!-- ============ HEADER ============ -->
+<header class="site-header site-header--solid" id="siteHeader">
+  <div class="container">
+    <a href="index.html" class="header-logo"><img src="assets/logo.png" alt="Eastern Sands Motel" class="header-logo-img"></a>
+    <div class="header-actions chat-header-actions">
+      <a href="contact.html" class="header-pill-btn header-pill--primary">Book Your Stay <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="12" y2="12"/><polyline points="5,12 12,12 12,5"/></svg></a>
+      <button class="hamburger-btn" id="menuOpen" aria-label="Open menu"><span class="hamburger-icon"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ FULLSCREEN NAV ============ -->
+<div class="fullscreen-nav" id="fullscreenNav" role="dialog" aria-modal="true" aria-label="Main menu">
+  <div class="fullscreen-nav-bg"><img src="assets/banner/hero-banner1.jpg" alt=""></div>
+  <div class="fullscreen-nav-inner">
+    <div class="fullscreen-nav-header">
+      <a href="index.html" class="header-logo"><img src="assets/logo.png" alt="Eastern Sands Motel" class="header-logo-img"></a>
+      <div class="fullscreen-nav-header-actions">
+        <a href="contact.html" class="header-pill-btn header-pill--primary" style="background:var(--blue);color:#fff;">Book Your Stay</a>
+        <a href="contact.html" class="btn btn-outline-white btn-sm" style="border-radius:50px;">Contact Us</a>
+        <button class="close-btn" id="menuClose" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+    </div>
+    <div class="fullscreen-nav-body">
+      <div>
+        <div class="fullscreen-nav-columns">
+          <div>
+            <a href="index.html" class="fullscreen-nav-link">Home</a>
+            <a href="accommodation.html" class="fullscreen-nav-link">Accommodation</a>
+            <a href="gallery.html" class="fullscreen-nav-link">Gallery</a>
+            <a href="about.html" class="fullscreen-nav-link">About Us</a>
+            <a href="contact.html" class="fullscreen-nav-link">Contact Us</a>
+            <a href="chat.html" class="fullscreen-nav-link is-active">AI Concierge</a>
+          </div>
+          <div>
+            <a href="room-standard.html" class="fullscreen-nav-link">Standard Room</a>
+            <a href="room-deluxe-balcony.html" class="fullscreen-nav-link">Deluxe Balcony</a>
+            <a href="room-deluxe-bay.html" class="fullscreen-nav-link">Deluxe Bay View</a>
+            <a href="room-family.html" class="fullscreen-nav-link">Family Rooms</a>
+          </div>
+        </div>
+        <div class="fullscreen-nav-secondary"><a href="about.html#faq">FAQs</a><a href="gallery.html">Gallery</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CHAT INTERFACE ============ -->
+<main class="chat-main">
+  <!-- Sidebar -->
+  <aside class="chat-sidebar" id="chatSidebar">
+    <div class="chat-sidebar-header">
+      <div class="chat-brand">
+        <div class="chat-brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 017 7c0 3-2 5.5-4 7.5L12 20l-3-3.5C7 14.5 5 12 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </div>
+        <div>
+          <h3 class="chat-brand-name">Eastern Sands</h3>
+          <span class="chat-brand-label">AI Concierge</span>
+        </div>
+      </div>
+      <button class="chat-sidebar-close" id="sidebarClose" aria-label="Close AI chat panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="chat-sidebar-body">
+      <p class="chat-sidebar-note">Ask me anything about Eastern Sands Motel — rooms, rates, local attractions, check-in times, or directions.</p>
+      <div class="chat-suggestions">
+        <h4 class="chat-suggestions-title">Try asking</h4>
+        <button class="chat-suggestion-chip" data-message="What rooms do you have available?">What rooms do you have?</button>
+        <button class="chat-suggestion-chip" data-message="How far is the motel from the Geelong waterfront?">Distance to waterfront?</button>
+        <button class="chat-suggestion-chip" data-message="What are the check-in and check-out times?">Check-in times?</button>
+        <button class="chat-suggestion-chip" data-message="What is there to do near the motel?">Things to do nearby?</button>
+        <button class="chat-suggestion-chip" data-message="Do you offer family rooms?">Family rooms?</button>
+        <button class="chat-suggestion-chip" data-message="How do I book directly?">How to book direct?</button>
+      </div>
+    </div>
+    <div class="chat-sidebar-footer">
+      <a href="contact.html" class="btn btn-blue btn-sm" style="width:100%;text-align:center;">Book Your Stay</a>
+    </div>
+  </aside>
+
+  <!-- Chat Area -->
+  <section class="chat-area">
+    <div class="chat-area-header">
+      <button class="chat-sidebar-toggle" id="sidebarToggle" aria-label="Open AI chat panel">
+        <svg class="chat-toggle-icon chat-toggle-icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="chat-toggle-icon chat-toggle-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="chat-area-header-info">
+        <div class="chat-status-dot"></div>
+        <span>AI Concierge</span>
+      </div>
+      <button class="chat-mobile-close" id="mobileChatClose" aria-label="Minimize AI chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="chat-clear-btn" id="clearChat" title="New conversation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        <span>New Chat</span>
+      </button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <!-- Welcome message -->
+      <div class="chat-message chat-message--ai">
+        <div class="chat-avatar chat-avatar--ai">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 017 7c0 3-2 5.5-4 7.5L12 20l-3-3.5C7 14.5 5 12 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </div>
+        <div class="chat-bubble chat-bubble--ai">
+          <p>Welcome to <strong>Eastern Sands Motel</strong>! I can help you with rooms, rates, local attractions, check-in times, and anything else about your Geelong stay.</p>
+          <p style="margin-top:8px;">What can I help you with?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <div class="chat-input-wrapper">
+        <textarea class="chat-input" id="chatInput" placeholder="Ask about rooms, rates, directions..." rows="1"></textarea>
+        <button class="chat-send-btn" id="chatSend" aria-label="Send message" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </div>
+      <p class="chat-disclaimer">AI responses may not always be accurate. Please verify important details by contacting us directly.</p>
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>
