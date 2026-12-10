@@ -6,15 +6,33 @@ from app.providers.errors import ProviderConfigurationError
 from app.providers.local import LocalKnowledgeResponder
 from app.providers.openai import OpenAIProvider
 from app.schemas.chat import ChatRequest, ChatResponse
+from app.services.conversation import ConversationService
 
 
 class ChatService:
-    """Coordinates a chat provider to answer a request."""
+    """Coordinates conversational responses and the chat provider."""
 
     def __init__(self, provider: ChatProvider) -> None:
         self._provider = provider
+        self._conversation = ConversationService()
 
     async def generate(self, request: ChatRequest) -> ChatResponse:
+        # Handle standalone greetings and general conversation.
+        answer = self._conversation.get_response(request.message)
+
+        if answer is not None:
+            return ChatResponse(
+                answer=answer,
+                source=getattr(
+                    self._provider,
+                    "SOURCE",
+                    "eastern_sands_knowledge",
+                ),
+                requires_staff_contact=False,
+                booking_url=None,
+            )
+
+        # Preserve existing chatbot behaviour for motel enquiries.
         return await self._provider.generate(request)
 
 

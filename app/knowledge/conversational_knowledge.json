@@ -1,0 +1,224 @@
+{
+  "version": "1.0.0",
+  "intents": [
+    {
+      "id": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "hey there",
+        "hello there",
+        "hi there",
+        "hiya",
+        "gday",
+        "g'day",
+        "hey mate",
+        "hi mate",
+        "helo",
+        "hii"
+      ],
+      "responses": [
+        "Hello! Welcome to Eastern Sands Motel. How can I help you today?",
+        "Hi there! How may I assist you with your accommodation enquiries?",
+        "Welcome to Eastern Sands Motel! What can I help you with today?"
+      ]
+    },
+    {
+      "id": "wellbeing",
+      "patterns": [
+        "how are you",
+        "how are u",
+        "how r u",
+        "how are you doing",
+        "how is it going",
+        "how's it going",
+        "how are things",
+        "how have you been",
+        "are you okay",
+        "how are you today",
+        "hi how are you",
+        "hello how are you"
+      ],
+      "responses": [
+        "I'm doing well, thank you for asking! How can I assist you today?",
+        "Thanks for asking! I'm here and ready to help with your motel enquiries."
+      ]
+    },
+    {
+      "id": "casual_greeting",
+      "patterns": [
+        "what's up",
+        "whats up",
+        "wassup",
+        "sup",
+        "what are you doing",
+        "howdy",
+        "what's happening"
+      ],
+      "responses": [
+        "Hey there! I'm here to help you with your Eastern Sands Motel enquiries.",
+        "Hello! What can I help you with today?"
+      ]
+    },
+    {
+      "id": "morning",
+      "patterns": [
+        "good morning",
+        "morning",
+        "hello good morning"
+      ],
+      "responses": [
+        "Good morning! Welcome to Eastern Sands Motel. How may I assist you?"
+      ]
+    },
+    {
+      "id": "afternoon",
+      "patterns": [
+        "good afternoon",
+        "afternoon"
+      ],
+      "responses": [
+        "Good afternoon! How can I help you today?"
+      ]
+    },
+    {
+      "id": "evening",
+      "patterns": [
+        "good evening",
+        "evening"
+      ],
+      "responses": [
+        "Good evening! Welcome to Eastern Sands Motel. How may I assist you?"
+      ]
+    },
+    {
+      "id": "identity",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "what is your name",
+        "whats your name",
+        "are you real",
+        "are you a robot",
+        "are you ai",
+        "are you human",
+        "are you a chatbot",
+        "am i talking to a person"
+      ],
+      "responses": [
+        "I'm the AI-powered virtual assistant for Eastern Sands Motel. I'm here to help you with accommodation and motel enquiries."
+      ]
+    },
+    {
+      "id": "assistance",
+      "patterns": [
+        "help",
+        "help me",
+        "can you help me",
+        "i need help",
+        "can i ask you something",
+        "i have a question",
+        "can i ask a question",
+        "are you there",
+        "anyone there"
+      ],
+      "responses": [
+        "Of course! I'd be happy to help. What would you like to know?",
+        "Certainly! Please tell me how I can assist you."
+      ]
+    },
+    {
+      "id": "capabilities",
+      "patterns": [
+        "what can you do",
+        "how can you help",
+        "what do you know",
+        "what can i ask",
+        "what information do you have"
+      ],
+      "responses": [
+        "I can help you with information about Eastern Sands Motel, including accommodation, facilities, location, booking enquiries and reception contact details."
+      ]
+    },
+    {
+      "id": "gratitude",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thank u",
+        "thankyou",
+        "cheers",
+        "thanks mate",
+        "thanks a lot",
+        "many thanks",
+        "thank you so much"
+      ],
+      "responses": [
+        "You're very welcome! Please let me know if you need anything else.",
+        "My pleasure! We look forward to welcoming you to Eastern Sands Motel.",
+        "Happy to help!"
+      ]
+    },
+    {
+      "id": "appreciation",
+      "patterns": [
+        "great",
+        "awesome",
+        "excellent",
+        "fantastic",
+        "perfect",
+        "very helpful",
+        "that's great",
+        "good job",
+        "well done"
+      ],
+      "responses": [
+        "I'm glad I could help! Is there anything else you'd like to know?"
+      ]
+    },
+    {
+      "id": "acknowledgement",
+      "patterns": [
+        "ok",
+        "okay",
+        "alright",
+        "sure",
+        "i see",
+        "understood",
+        "sounds good"
+      ],
+      "responses": [
+        "Let me know if you have any other questions."
+      ]
+    },
+    {
+      "id": "apology",
+      "patterns": [
+        "sorry",
+        "my apologies",
+        "sorry about that",
+        "my mistake"
+      ],
+      "responses": [
+        "No worries at all! How can I help?"
+      ]
+    },
+    {
+      "id": "farewell",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "take care",
+        "good night",
+        "have a nice day"
+      ],
+      "responses": [
+        "Thank you for visiting Eastern Sands Motel. Have a wonderful day!",
+        "Goodbye! We hope to welcome you to Eastern Sands Motel soon."
+      ]
+    }
+  ]
+}
