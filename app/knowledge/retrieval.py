@@ -674,10 +674,12 @@ def _knowledge_chunks(knowledge: MotelKnowledge) -> list[KnowledgeChunk]:
         topics=("nearby",),
     ))
 
+    # General distance overview
     distances = "; ".join(
         f"{claim.place} about {claim.approximate_distance_metres} metres away"
         for claim in nearby.website_distance_claims
     )
+
     chunks.append(KnowledgeChunk(
         id="distances",
         text=f"Distance from {prop.name}: {distances}.",
@@ -687,6 +689,35 @@ def _knowledge_chunks(knowledge: MotelKnowledge) -> list[KnowledgeChunk]:
         booking_url=url,
         topics=("nearby",),
     ))
+
+    # Individual distance answers
+    for index, claim in enumerate(nearby.website_distance_claims):
+        place = claim.place
+        distance = claim.approximate_distance_metres
+
+        chunks.append(KnowledgeChunk(
+            id=f"distance-{index}",
+            text=(
+                f"Distance from {prop.name} to {place}. "
+                f"How far is {place} from the motel? "
+                f"{place} is approximately {distance} metres away."
+            ),
+            answer=(
+                f"{place} is approximately {distance} metres "
+                f"from {prop.name}."
+            ),
+            source=SOURCE_KNOWLEDGE,
+            priority=PRIORITY_KNOWLEDGE,
+            booking_url=url,
+            aliases=(
+                f"distance to {place}",
+                f"how far is {place}",
+                f"how close is {place}",
+            ),
+            boost_tokens=tuple(sorted(_tokens(place))),
+            topics=("nearby",),
+        ))
+
 
     room_type_names = prop.room_type_names or [room.name for room in knowledge.rooms]
     room_names = _join_parts(room_type_names)
