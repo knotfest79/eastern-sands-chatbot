@@ -1,74 +1,90 @@
 [
-    {
-        "question": "What rooms are available on the ground floor?",
-        "answer": "Only Deluxe Bay View rooms are on the ground floor."
-    },
-    {
-        "question": "Does the motel have a lift?",
-        "answer": "The motel does not have a lift; all access to the first floor is via stairs."
-    },
-    {
-        "question": "Is the motel a single-storey or multi-storey property?",
-        "answer": "The motel is a two-storey building with stair access only to the first floor."
-    },
-    {
-        "question": "Is parking available for guests?",
-        "answer": "Yes, there is free on-site parking for guests. 1 parking spot per room."
-    },
-    {
-        "question": "Can I check-in early?",
-        "answer": "Early check-ins are available subject to availability. For more information, please contact our reception regarding your request."
-    },
-    {
-        "question": "Is breakfast/meals available?",
-        "answer": "There is no breakfast or meals available on-site. There are cafes and restaurants available within walking distance of the motel."
-    },
-    {
-        "question": "Can I check-out late?",
-        "answer": "Late check-outs can be arranged subject to availability of the room. For more information, please contact our reception regarding your request."
-    },
-    {
-        "question": "What are the check-in and check-out times?",
-        "answer": "Check-in time is between 2:00 pm and 9:00 pm. Late check-in can be arranged on request.  Fees will be applicable for check-in after 10:00 pm. Check-out time is 10 am."
-    },
-    {
-        "question": "What amenities are available at the property?",
-        "answer": "All rooms have a mini fridge, a microwave, a toaster, a kettle, an iron, a TV, toiletries, a hair dryer, tea, coffee, biscuits, and wifi."
-    },
-    {
-        "question": "Do the rooms have Smart TVs?",
-        "answer": "Yes, all of our rooms are equipped with Smart TVs."
-    },
-    {
-        "question": "Is Wi-Fi available, and is it free?",
-        "answer": "Yes, there is free wifi in all of our rooms."
-    },
-    {
-        "question": "Is a bond or security deposit required?",
-        "answer": "Yes, a security bond of $200 is required during check-in. This bond is refundable within 7 days of check-out, provided that there is no damage made to the motel property at the end of your stay. For further information, please contact our reception."
-    },
-    {
-        "question": "What is the cancellation policy?",
-        "answer": "All cancellations need a minimum of 72 hours' notice to the motel or third party the booking was made through."
-    },
-    {
-        "question": "What is the contact email address?",
-        "answer": "For any enquiries, please contact easternsands1@gmail.com"
-    },
-    {
-        "question": "What is the phone number?",
-        "answer": "For any enquiries, please contact 0352 215 577 or 0424 335 768"
-    },
-    {
-        "question": "Does the motel have pet-friendly rooms?",
-        "answer": "No, the motel does not have any pet-friendly rooms."
-    },
-    {
-        "question": "Does the motel have disability-accessible rooms?",
-        "answer": "No, unfortunately, the motel does not have any disability-accessible rooms."
-    },
-    {
-        "question": "Can we book directly with the motel?",
-        "answer": "Yes, Please book online on our website or call 0352 215 577 to speak to one of our staff members about making a booking."
-    }
+  {
+    "question": "What room types does the motel offer?",
+    "answer": "The motel offers eight room types: Standard Room, Deluxe Bay View, Standard Family Room, Standard Family Room – Queen, Family Bay View, Deluxe Queen, Deluxe Queen Balcony, and Deluxe Bay View Queen. For more information, please visit our website."
+  },
+  {
+    "question": "Does the motel consist of a single level or multiple storeys?",
+    "answer": "The motel is a two-storey building, with access to the upper floor via stairs only."
+  },
+  {
+    "question": "Does the motel have a lift?",
+    "answer": "No, the motel does not have a lift. Access to the first floor is via stairs only."
+  },
+  {
+    "question": "Which room types are available on the ground floor?",
+    "answer": "Only Deluxe Bay View rooms are located on the ground floor."
+  },
+  {
+    "question": "Does the motel have disability-accessible rooms?",
+    "answer": "No, unfortunately, the motel does not have any disability-accessible rooms."
+  },
+  {
+    "question": "Does the motel have pet-friendly rooms?",
+    "answer": "No, the motel does not have any pet-friendly rooms. Pets are strictly prohibited inside all rooms."
+  },
+  {
+    "question": "Does the motel require guests to pay a security deposit or bond at booking or check-in?",
+    "answer": "A refundable security bond of $200 is required at check-in. The bond will be refunded within 7 days of check-out, provided no damage has been caused to the motel property during the stay. For further information, please contact reception."
+  },
+  {
+    "question": "What is the motel's cancellation policy?",
+    "answer": "All booking cancellations must be made at least 72 hours in advance. Guests must notify either the motel directly or the third-party booking provider through which the reservation was made."
+  },
+  {
+    "question": "Does the motel offer non-smoking rooms?",
+    "answer": "All rooms at the motel are strictly non-smoking. Smoking is not permitted inside any guest room, and a $100 penalty applies if guests smoke inside their rooms. Guests may smoke on the balcony or outside their room."
+  },
+  {
+    "question": "What is the motel's policy regarding smoking on the premises?",
+    "answer": "Smoking is strictly prohibited inside all guest rooms. A $100 penalty applies if guests smoke inside their rooms. Guests may smoke on the balcony or outside their room."
+  },
+  {
+    "question": "Can visitors or friends enter a guest room?",
+    "answer": "For the safety, security, and comfort of all guests, all visitors must be registered with Reception before entering a guest room. Guests must provide their visitors' names in advance. Unregistered or undeclared visitors are strictly prohibited. Management may cancel a booking if unauthorised or unregistered visitors are found in the room."
+  },
+  {
+    "question": "What facilities and amenities does the motel offer to guests?",
+    "answer": "All rooms have a mini fridge, microwave, toaster, kettle, iron, Smart TV, complimentary toiletries, hair dryer, tea, coffee, biscuits, and free Wi-Fi."
+  },
+  {
+    "question": "Does the motel offer breakfast or other meal services to guests?",
+    "answer": "Breakfast and other meals are not available on-site at the motel. However, several cafés and restaurants are within walking distance."
+  },
+  {
+    "question": "Does the motel have Smart TVs in the room?",
+    "answer": "Yes, all guest rooms are equipped with Smart TVs."
+  },
+  {
+    "question": "Is Wi-Fi available in all guest rooms?",
+    "answer": "Yes, complimentary Wi-Fi is available in all guest rooms."
+  },
+  {
+    "question": "Does the motel provide on-site parking for guests?",
+    "answer": "Yes, the motel provides complimentary on-site parking for guests, with one parking space allocated per room."
+  },
+  {
+    "question": "What are the motel's check-in and check-out times?",
+    "answer": "Check-in is between 2:00 pm and 9:30 pm. Late check-in can be arranged on request; additional fees may apply for check-ins after 10:00 pm. Check-out is by 10:00 am."
+  },
+  {
+    "question": "Is early check-in available at the motel?",
+    "answer": "Early check-in may be available on request, subject to room availability. Please contact Reception in advance to confirm availability and any applicable fees."
+  },
+  {
+    "question": "Is late check-out available at the motel?",
+    "answer": "Late check-out may be arranged subject to room availability. Please contact Reception in advance to confirm availability and any applicable fees."
+  },
+  {
+    "question": "Can guests make a reservation directly with the motel?",
+    "answer": "Yes. Guests can book directly through the motel website or call (03) 5221 5577 or 0424 335 768 to speak with reception and make a reservation."
+  },
+  {
+    "question": "What are the motel's contact phone numbers?",
+    "answer": "For enquiries or reservations, please call (03) 5221 5577 or 0424 335 768."
+  },
+  {
+    "question": "What is the motel's contact email address?",
+    "answer": "For enquiries or reservations, please email easternsands1@gmail.com."
+  }
 ]

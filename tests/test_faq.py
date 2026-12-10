@@ -44,7 +44,7 @@ def test_real_faq_file_loads_successfully():
         faq_file=REPO_ROOT / "app/knowledge/ES_FAQ_Database.json",
     )
     faq = loader.faq()
-    assert len(faq) == 18
+    assert len(faq) == 22
     assert all(entry.question and entry.answer for entry in faq)
     assert all(isinstance(entry, FAQEntry) for entry in faq)
 

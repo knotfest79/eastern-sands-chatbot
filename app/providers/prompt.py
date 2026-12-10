@@ -39,11 +39,13 @@ def build_system_prompt(
     amenities = knowledge.property_amenities_and_services
     nearby = knowledge.location_and_nearby
 
+    room_types = prop.room_type_names or [room.name for room in knowledge.rooms]
     rooms_text = "\n".join(
         f"- {r.name}: up to {r.maximum_guests} guests; beds: {_format_beds(r)}; "
         f"features: {', '.join(r.verified_features) or 'Not listed'}."
         for r in knowledge.rooms
     )
+    room_types_text = ", ".join(room_types)
 
     reception = ", ".join(
         f"{h.period} {h.opens} to {h.closes}" for h in stay.reception_hours
@@ -65,10 +67,15 @@ APPROVED MOTEL INFORMATION
 - Official website: {prop.website}
 - Booking URL: {prop.booking_url}
 - Description: {prop.description}
-- Check-in: from {stay.check_in_from}; Check-out: before {stay.check_out_before}
+- Check-in: from {stay.check_in_from}{f' until {stay.check_in_until}' if stay.check_in_until else ''}; Check-out: before {stay.check_out_before}
 - Reception hours: {reception} (the official contact page states {stay.official_website_opening_hours}; these sources differ, so direct guests to call {prop.phone} to confirm)
 - Children: {stay.children_policy} {stay.children_rates}
 - Pets: {stay.pet_policy}
+- Building access: {stay.building_layout or 'Not confirmed'}
+- Ground-floor rooms: {', '.join(stay.ground_floor_room_types) or 'Not confirmed'}
+- Accessibility: {stay.accessibility_policy or 'Not confirmed'}
+- Smoking: {stay.smoking_policy or 'Not confirmed'}
+- Visitors: {stay.visitor_policy or 'Not confirmed'}
 - Room facilities: {', '.join(prop.verified_room_facilities)}
 - Confirmed on-site services: {', '.join(amenities.confirmed_from_official_website)}
 - Services that are listed but should be confirmed with staff: {', '.join(amenities.listed_but_confirmation_recommended)}
@@ -77,6 +84,7 @@ APPROVED MOTEL INFORMATION
 - Transport: {', '.join(nearby.transport_information)}
 
 ROOMS
+Available room types: {room_types_text}
 {rooms_text}
 
 PRICING AND AVAILABILITY

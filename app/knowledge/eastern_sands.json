@@ -37,13 +37,24 @@
       "Toaster"
     ],
     "room_options": [
-      "Non-smoking rooms are available",
+      "All rooms are strictly non-smoking",
       "Deluxe rooms with bay views are available"
+    ],
+    "room_type_names": [
+      "Standard Room",
+      "Deluxe Bay View",
+      "Standard Family Room",
+      "Standard Family Room – Queen",
+      "Family Bay View",
+      "Deluxe Queen",
+      "Deluxe Queen Balcony",
+      "Deluxe Bay View Queen"
     ]
   },
   "stay_information": {
-    "check_in_from": "14:00",
-    "check_out_before": "10:00",
+    "check_in_from": "2:00 pm",
+    "check_in_until": "9:30 pm",
+    "check_out_before": "10:00 am",
     "reception_hours": [
       {
         "period": "morning",
@@ -61,28 +72,21 @@
     "minimum_age_limit": null,
     "children_policy": "Children of all ages are allowed.",
     "children_rates": "Children aged 2 years and under can stay for free.",
-    "pet_policy": "No pets allowed.",
+    "pet_policy": "No pet-friendly rooms. Pets are strictly prohibited inside all rooms.",
     "official_website_opening_hours": "10:00 to 21:00",
-    "hours_conflict_note": "The official contact page states opening time from 10:00 to 21:00, while the direct-booking page lists reception from 10:00 to 11:30 and 14:00 to 20:30. Guests should call the motel to confirm reception availability."
+    "hours_conflict_note": "The official contact page states opening time from 10:00 to 21:00, while the direct-booking page lists reception from 10:00 to 11:30 and 14:00 to 20:30. Guests should call the motel to confirm reception availability.",
+    "building_layout": "The motel is a two-storey building, with access to the upper floor via stairs only. There is no lift.",
+    "ground_floor_room_types": [
+      "Deluxe Bay View"
+    ],
+    "accessibility_policy": "The motel does not have disability-accessible rooms.",
+    "smoking_policy": "All rooms are strictly non-smoking. Smoking inside a guest room incurs a $100 penalty. Guests may smoke on the balcony or outside their room.",
+    "visitor_policy": "All visitors must be registered with Reception before entering a guest room, and their names must be provided in advance. Unregistered or undeclared visitors are prohibited; management may cancel a booking if they are found in a room."
   },
   "property_amenities_and_services": {
-    "confirmed_from_official_website": [
-      "Restaurant",
-      "Computer hookups in rooms",
-      "Fax services for guests"
-    ],
-    "listed_but_confirmation_recommended": [
-      "Babysitting service",
-      "Room service",
-      "Video cassette player availability",
-      "Video tape rental",
-      "Long-distance telephone service"
-    ],
-    "restaurant": {
-      "name": "Malt Shovel Taphouse Geelong",
-      "website_description_summary": "The accommodation page states that the on-site venue serves dinner, including rotisserie meats, other mains and desserts, and offers craft beer experiences.",
-      "current_operation_requires_confirmation": true
-    }
+    "confirmed_from_official_website": [],
+    "listed_but_confirmation_recommended": [],
+    "restaurant": null
   },
   "location_and_nearby": {
     "location_summary": "The property is in central Geelong and the official website describes it as within walking distance of the waterfront.",
@@ -132,7 +136,7 @@
   "rooms": [
     {
       "id": "standard",
-      "name": "Standard",
+      "name": "Standard Room",
       "maximum_guests": 3,
       "beds": [
         {
@@ -220,7 +224,7 @@
     },
     {
       "id": "standard-family-room-queen",
-      "name": "Standard Family Room Queen",
+      "name": "Standard Family Room – Queen",
       "maximum_guests": 4,
       "beds": [],
       "bed_configuration_note": "The booking page did not display a bed configuration when this information was collected.",
@@ -277,17 +281,12 @@
     "availability_is_dynamic": true,
     "currency": "AUD",
     "booking_instruction": "Direct guests to the official booking URL for current prices and availability.",
-    "observed_cancellation_summary": "The displayed standard rates stated free cancellation up to 1 day before arrival.",
-    "cancellation_warning": "Cancellation conditions can vary by rate and booking date. Guests must confirm the conditions shown during booking."
+    "observed_cancellation_summary": "Booking cancellations must be made at least 72 hours in advance.",
+    "cancellation_warning": "Guests must notify the motel directly or the third-party booking provider through which the reservation was made."
   },
   "unconfirmed_information": [
-    "Parking arrangements and charges",
-    "Accessible rooms and accessibility features",
     "Extra-bed and cot availability",
-    "Security deposit or pre-authorisation requirements",
     "Accepted payment methods",
-    "Smoking areas outside guest rooms",
-    "Early check-in and late check-out availability",
     "Restaurant opening days and hours"
   ],
   "chatbot_rules": {
@@ -301,8 +300,18 @@
   "source_metadata": {
     "primary_source": "https://easternsandsmotel.bookus.direct/",
     "retrieved_on": "2026-08-31",
-    "source_type": "public direct-booking page and official property website",
+    "source_type": "client-provided concierge FAQ, direct-booking page and official property website",
     "sources": [
+      {
+        "url": "Client-provided Questions - AI Concierge.docx",
+        "used_for": [
+          "Room types",
+          "Building access and ground-floor rooms",
+          "Accessibility, pet, smoking and visitor policies",
+          "Bond, cancellation, check-in/out, parking and contact details",
+          "Room amenities and meal service"
+        ]
+      },
       {
         "url": "https://easternsandsmotel.bookus.direct/",
         "used_for": [
@@ -355,9 +364,9 @@
       }
     ],
     "known_conflicts": [
-      "The direct-booking page lists info@easternsandsmotel.com.au, while the official website lists easternsands1@gmail.com.",
-      "The direct-booking page lists split reception hours ending at 20:30, while the official contact page lists opening time from 10:00 to 21:00."
+      "The direct-booking page lists info@easternsandsmotel.com.au, while the client-provided concierge FAQ lists easternsands1@gmail.com.",
+      "The official contact page lists opening time from 10:00 to 21:00, while the direct-booking page lists split reception hours ending at 20:30."
     ],
-    "notes": "Room prices and availability were observed for one example stay and must not be treated as permanent rates. Room-name features such as balcony and bay view are derived from the official room names. Services marked with an asterisk on the amenities page and the restaurant's current operation should be confirmed with the motel before the chatbot presents them as current guarantees."
+    "notes": "The client-provided concierge FAQ is the confirmed source for operational policies and takes priority over older website-derived information. Room prices and availability were observed for one example stay and must not be treated as permanent rates. The FAQ lists eight room types; detailed capacity and bed information remains available only for the room profiles recorded here."
   }
 }

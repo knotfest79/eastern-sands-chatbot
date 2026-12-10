@@ -30,6 +30,7 @@ class Property(_ForbidExtra):
     general_room_categories: list[str]
     verified_room_facilities: list[str]
     room_options: list[str]
+    room_type_names: list[str] = Field(default_factory=list)
 
 
 class ReceptionHoursEntry(_ForbidExtra):
@@ -41,6 +42,7 @@ class ReceptionHoursEntry(_ForbidExtra):
 class StayInformation(_ForbidExtra):
     check_in_from: str
     check_out_before: str
+    check_in_until: Optional[str] = None
     reception_hours: list[ReceptionHoursEntry]
     guest_address_required_for_booking: bool
     guest_phone_required_for_booking: bool
@@ -50,6 +52,11 @@ class StayInformation(_ForbidExtra):
     pet_policy: str
     official_website_opening_hours: str
     hours_conflict_note: str
+    building_layout: Optional[str] = None
+    ground_floor_room_types: list[str] = Field(default_factory=list)
+    accessibility_policy: Optional[str] = None
+    smoking_policy: Optional[str] = None
+    visitor_policy: Optional[str] = None
 
 
 class Restaurant(_ForbidExtra):
@@ -61,7 +68,7 @@ class Restaurant(_ForbidExtra):
 class PropertyAmenitiesAndServices(_ForbidExtra):
     confirmed_from_official_website: list[str]
     listed_but_confirmation_recommended: list[str]
-    restaurant: Restaurant
+    restaurant: Optional[Restaurant] = None
 
 
 class WebsiteDistanceClaim(_ForbidExtra):

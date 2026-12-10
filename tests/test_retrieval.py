@@ -104,7 +104,8 @@ async def test_check_out_time(responder):
 @pytest.mark.parametrize("question", ["Is wifi free?", "Do you have wifi?"])
 @pytest.mark.asyncio
 async def test_wifi_paraphrases(responder, question):
-    assert "wifi" in (await _ask(responder, question)).lower()
+    answer = (await _ask(responder, question)).lower()
+    assert "wifi" in answer or "wi-fi" in answer
 
 
 @pytest.mark.asyncio
@@ -181,8 +182,8 @@ async def test_cancellation_paraphrases(responder, question):
 @pytest.mark.parametrize(
     ("question", "expected_room"),
     [
-        ("Which room fits four people?", "Standard Family Room Queen"),
-        ("Which room can hold 4 people?", "Standard Family Room Queen"),
+        ("Which room fits four people?", "Standard Family Room – Queen"),
+        ("Which room can hold 4 people?", "Standard Family Room – Queen"),
         ("Which room sleeps five?", "Family Bay View"),
         ("Which room can hold five guests?", "Family Bay View"),
         ("How many people can the deluxe bay view hold?", "Deluxe Bay View"),
@@ -217,7 +218,7 @@ async def test_public_transport(responder):
 
 @pytest.mark.asyncio
 async def test_breakfast(responder):
-    assert "no breakfast" in (await _ask(responder, "Is breakfast served?")).lower()
+    assert "not available" in (await _ask(responder, "Is breakfast served?")).lower()
 
 
 @pytest.mark.asyncio
@@ -240,6 +241,26 @@ async def test_single_storey_question(responder):
 @pytest.mark.asyncio
 async def test_ground_floor_rooms(responder):
     assert "Deluxe Bay View" in (await _ask(responder, "Which rooms are on the ground floor?"))
+
+
+@pytest.mark.asyncio
+async def test_room_types_match_confirmed_concierge_information(responder):
+    answer = await _ask(responder, "What types of rooms do you offer?")
+    assert "eight room types" in answer.lower()
+    assert "Deluxe Bay View Queen" in answer
+
+
+@pytest.mark.asyncio
+async def test_smoking_policy_matches_confirmed_concierge_information(responder):
+    answer = await _ask(responder, "Can I smoke in my room?")
+    assert "$100" in answer
+    assert "balcony" in answer.lower()
+
+
+@pytest.mark.asyncio
+async def test_visitor_policy_matches_confirmed_concierge_information(responder):
+    answer = await _ask(responder, "Can my friend visit my room?")
+    assert "registered with Reception" in answer
 
 
 @pytest.mark.parametrize(
@@ -267,11 +288,11 @@ async def test_conflicting_reception_hours_require_staff(responder):
 
 
 @pytest.mark.asyncio
-async def test_confirmed_faq_takes_priority_over_older_knowledge(responder):
-    """The client-confirmed FAQ wins for a near-tie with the older knowledge."""
+async def test_confirmed_check_in_information_matches_concierge_information(responder):
+    """The check-in response remains aligned with the confirmed concierge data."""
     answer = await _ask(responder, "When is check-in?")
     assert "2:00 pm" in answer
-    assert answer.strip().startswith("Check-in time is between")
+    assert "9:30 pm" in answer
 
 
 @pytest.mark.parametrize(

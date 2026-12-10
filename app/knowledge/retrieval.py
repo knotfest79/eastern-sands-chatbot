@@ -226,7 +226,7 @@ _TOPIC_CUES: dict[str, tuple[str, ...]] = {
     "location": ("address", "located", "location", "street", "city",
                  "postcode", "gps", "where"),
     "policy": ("deposit", "bond", "security", "policy", "pet", "dog", "cat",
-               "animal", "smoke", "smoking", "age", "cot", "cots"),
+               "animal", "smoke", "smoking", "visitor", "visit", "friend", "age", "cot", "cots"),
     "accessibility": ("wheelchair", "accessib", "disabl", "disability"),
     "times": ("checkin", "check_in", "checkout", "check_out", "arriv",
               "depart", "leave", "early", "late", "reception", "hour"),
@@ -254,7 +254,7 @@ _FAQ_TOPIC_KEYWORDS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ("wifi", ("wi-fi", "wi fi", "wifi", "internet", "wireless")),
     ("amenities", ("amenit", "smart_tv", "smart tv", "smart", "fridge",
                    "microwave", "toiletri", "iron", "kettle")),
-    ("policy", ("bond", "deposit", "security", "pet", "animal")),
+    ("policy", ("bond", "deposit", "security", "pet", "animal", "smok", "visitor", "friend")),
     ("cancellation", ("cancell", "cancel")),
     ("contact", ("email", "phone", "telephone")),
     ("accessibility", ("disability", "accessible", "wheelchair")),
@@ -557,10 +557,14 @@ def _knowledge_chunks(knowledge: MotelKnowledge) -> list[KnowledgeChunk]:
     chunks.append(KnowledgeChunk(
         id="check-in",
         text=(
-            f"Check-in time at {prop.name} is from {stay.check_in_from}. Guests "
-            f"can arrive and check in from {stay.check_in_from}."
+            f"Check-in time at {prop.name} is from {stay.check_in_from}"
+            f"{f' until {stay.check_in_until}' if stay.check_in_until else ''}. "
+            f"Guests can arrive and check in from {stay.check_in_from}."
         ),
-        answer=f"Check-in is from {stay.check_in_from}.",
+        answer=(
+            f"Check-in is from {stay.check_in_from}"
+            f"{f' until {stay.check_in_until}' if stay.check_in_until else ''}."
+        ),
         source=SOURCE_KNOWLEDGE,
         priority=PRIORITY_KNOWLEDGE,
         booking_url=url,
@@ -630,23 +634,24 @@ def _knowledge_chunks(knowledge: MotelKnowledge) -> list[KnowledgeChunk]:
     ))
 
     restaurant = amen.restaurant
-    chunks.append(KnowledgeChunk(
-        id="restaurant",
-        text=(
-            f"On-site venue: {restaurant.name}. {restaurant.website_description_summary} "
-            f"The restaurant's current operation requires confirmation, so call {phone}."
-        ),
-        answer=(
-            f"The on-site venue is {restaurant.name}. "
-            f"{restaurant.website_description_summary} Its current operation "
-            f"requires confirmation, so please check with the motel."
-        ),
-        source=SOURCE_KNOWLEDGE,
-        priority=PRIORITY_KNOWLEDGE,
-        requires_staff_contact=True,
-        booking_url=url,
-        topics=("food",),
-    ))
+    if restaurant is not None:
+        chunks.append(KnowledgeChunk(
+            id="restaurant",
+            text=(
+                f"On-site venue: {restaurant.name}. {restaurant.website_description_summary} "
+                f"The restaurant's current operation requires confirmation, so call {phone}."
+            ),
+            answer=(
+                f"The on-site venue is {restaurant.name}. "
+                f"{restaurant.website_description_summary} Its current operation "
+                f"requires confirmation, so please check with the motel."
+            ),
+            source=SOURCE_KNOWLEDGE,
+            priority=PRIORITY_KNOWLEDGE,
+            requires_staff_contact=True,
+            booking_url=url,
+            topics=("food",),
+        ))
 
     attractions = _join_parts(nearby.nearby_attractions)
     activities = _join_parts(nearby.nearby_activities)
@@ -683,18 +688,19 @@ def _knowledge_chunks(knowledge: MotelKnowledge) -> list[KnowledgeChunk]:
         topics=("nearby",),
     ))
 
-    room_names = _join_parts(room.name for room in knowledge.rooms)
+    room_type_names = prop.room_type_names or [room.name for room in knowledge.rooms]
+    room_names = _join_parts(room_type_names)
     chunks.append(KnowledgeChunk(
         id="rooms-overview",
         text=(
             f"Room types, kinds of rooms and room options available at "
             f"{prop.name}: {room_names}. "
-            f"The motel offers {len(knowledge.rooms)} room types and "
+            f"The motel offers {len(room_type_names)} room types and "
             f"{prop.room_count} rooms in total, in "
             f"{_join_parts(prop.general_room_categories)} categories."
         ),
         answer=(
-            f"The motel offers {len(knowledge.rooms)} room types with "
+            f"The motel offers {len(room_type_names)} room types with "
             f"{prop.room_count} rooms in total: {room_names}. Ask me about a "
             f"specific room for guest capacity and beds."
         ),
